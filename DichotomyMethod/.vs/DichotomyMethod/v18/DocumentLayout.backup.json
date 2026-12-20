@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651E3E-6A6E-4E4E-8A31-E48F632B764A}|..\\Sorting\\Sorting\\Sorting.csproj|c:\\users\\konstantin\\source\\repos\\sorting\\sorting\\sortmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651E3E-6A6E-4E4E-8A31-E48F632B764A}|..\\Sorting\\Sorting\\Sorting.csproj|c:\\users\\konstantin\\source\\repos\\sorting\\sorting\\sortmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\slau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|solutionrelative:slau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\slau\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|solutionrelative:slau\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\slau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|solutionrelative:slau\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA02ED71-0F25-470A-B983-7422C4CBC388}|NewtoneMethod\\NewtoneMethod.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\newtonemethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA02ED71-0F25-470A-B983-7422C4CBC388}|NewtoneMethod\\NewtoneMethod.csproj|solutionrelative:newtonemethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA02ED71-0F25-470A-B983-7422C4CBC388}|NewtoneMethod\\NewtoneMethod.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\newtonemethod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA02ED71-0F25-470A-B983-7422C4CBC388}|NewtoneMethod\\NewtoneMethod.csproj|solutionrelative:newtonemethod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\slau\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E5C453F-5CE7-4BEC-889A-608E9844D197}|SLAU\\SLAU.csproj|solutionrelative:slau\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Program.cs",
+              "RelativeDocumentMoniker": "SLAU\\Program.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Program.cs",
+              "RelativeToolTip": "SLAU\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T14:04:13.993Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.cs",
+              "RelativeDocumentMoniker": "SLAU\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.cs",
+              "RelativeToolTip": "SLAU\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:59:36.096Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SLAU\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.Designer.cs",
+              "RelativeToolTip": "SLAU\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:59:31.026Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.cs",
+              "RelativeDocumentMoniker": "SLAU\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\SLAU\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SLAU\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:58:21.26Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SortMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeDocumentMoniker": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeToolTip": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwCgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:36:26.955Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\NewtoneMethod\\Program.cs",
+              "RelativeDocumentMoniker": "NewtoneMethod\\Program.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\NewtoneMethod\\Program.cs",
+              "RelativeToolTip": "NewtoneMethod\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:55:01.155Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\NewtoneMethod\\Form1.cs",
+              "RelativeDocumentMoniker": "NewtoneMethod\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\NewtoneMethod\\Form1.cs",
+              "RelativeToolTip": "NewtoneMethod\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:46:07.432Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeDocumentMoniker": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\Sorting\\Sorting\\SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:08:46.925Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
